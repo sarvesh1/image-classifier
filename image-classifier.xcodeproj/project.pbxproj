@@ -6,13 +6,41 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F392AA172E897D4E00388A14 /* YOLO in Frameworks */ = {isa = PBXBuildFile; productRef = F392AA162E897D4E00388A14 /* YOLO */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		F392AA072E895BDA00388A14 /* image-classifier.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "image-classifier.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F392AA1F2E8988C200388A14 /* Exceptions for "image-classifier" folder in "image-classifier" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"yolo11n-pose.mlpackage",
+			);
+			target = F392AA062E895BDA00388A14 /* image-classifier */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		F392AA212E8988C900388A14 /* Exceptions for "image-classifier" folder in "Copy Bundle Resources" phase from "image-classifier" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = F392AA052E895BDA00388A14 /* Resources */;
+			membershipExceptions = (
+				"yolo11n-pose.mlpackage",
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F392AA092E895BDA00388A14 /* image-classifier */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F392AA1F2E8988C200388A14 /* Exceptions for "image-classifier" folder in "image-classifier" target */,
+				F392AA212E8988C900388A14 /* Exceptions for "image-classifier" folder in "Copy Bundle Resources" phase from "image-classifier" target */,
+			);
 			path = "image-classifier";
 			sourceTree = "<group>";
 		};
@@ -23,6 +51,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F392AA172E897D4E00388A14 /* YOLO in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +94,7 @@
 			);
 			name = "image-classifier";
 			packageProductDependencies = (
+				F392AA162E897D4E00388A14 /* YOLO */,
 			);
 			productName = "image-classifier";
 			productReference = F392AA072E895BDA00388A14 /* image-classifier.app */;
@@ -94,6 +124,9 @@
 			);
 			mainGroup = F392A9FE2E895BDA00388A14;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F392AA152E897D4E00388A14 /* XCRemoteSwiftPackageReference "yolo-ios-app" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F392AA082E895BDA00388A14 /* Products */;
 			projectDirPath = "";
@@ -256,6 +289,7 @@
 				DEVELOPMENT_TEAM = TJKQF683R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Realtime object detection";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +322,7 @@
 				DEVELOPMENT_TEAM = TJKQF683R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Realtime object detection";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -332,6 +367,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F392AA152E897D4E00388A14 /* XCRemoteSwiftPackageReference "yolo-ios-app" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ultralytics/yolo-ios-app.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F392AA162E897D4E00388A14 /* YOLO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F392AA152E897D4E00388A14 /* XCRemoteSwiftPackageReference "yolo-ios-app" */;
+			productName = YOLO;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = F392A9FF2E895BDA00388A14 /* Project object */;
 }
